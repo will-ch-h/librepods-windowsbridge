@@ -1,3 +1,14 @@
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> It has been rewritten from the ground as a native Windows 11 app in C# and .NET, to fix bugs and features that were hard to fix here.
+> The new version is in early release:
+>
+> **[AirPods Controller for Windows](https://github.com/will-ch-h/AirpodControllerforWindows)**
+>
+> Thanks to the LibrePods contributors, whose work both versions build on.
+
+
 # Librepods-WindowsBridge
 This fork only contains files for a windows "bridge" of librepods
 
